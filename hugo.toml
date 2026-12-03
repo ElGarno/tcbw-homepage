@@ -19,7 +19,7 @@ title = "Tennisclub Blau-Weiss Attendorn e.V."
   courtbookingURL = "https://tc-bw-attendorn.courtbooking.de/login?standard=true"
   courtbookingLabel = "Platz buchen"
   # Online-Anmeldung
-  anmeldungWebhook = "https://n8n.faffi.synology.me/webhook/tcbw-anmeldung"
+  anmeldungWebhook = "https://n8n.faffi.cloud/webhook/tcbw-anmeldung"
   sepaCreditorId = "DE96ZZZ00001146527"
 
 [menus]
